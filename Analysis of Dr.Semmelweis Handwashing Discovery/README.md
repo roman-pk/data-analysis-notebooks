@@ -1,1 +1,0 @@
-In this analysis, I used Dr. Semmelweis's Vienna General Hospital data sets from the 1840s. These data sets include information about childbirth and women's death rates from childbed fever on a monthly and annual basis. Using these data sets, I explore the effects of mandatory handwashing on death rates. 
